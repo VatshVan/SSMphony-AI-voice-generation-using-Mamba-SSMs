@@ -1,0 +1,21 @@
+# SSMphony Model Configuration
+model:
+  d_model: 512          # Model dimension
+  n_layers: 12          # Number of Mamba blocks
+  d_state: 16           # SSM state expansion (N)
+  expand: 2             # Block expansion factor (E)
+  d_conv: 4             # 1D Convolution kernel size
+  dt_rank: "auto"       # rank for delta projection (usually d_model/16)
+  vocab_size: 1024      # Number of EnCodec codebook entries (quantizers)
+  num_speakers: 50      # Capacity for Celebrity/Speaker IDs
+
+training:
+  batch_size: 16
+  learning_rate: 5e-4
+  weight_decay: 0.1
+  epochs: 50
+  segment_length: 2048  # Number of tokens per training window
+
+audio:
+  sample_rate: 24000    # Native EnCodec rate
+  bandwidth: 6.0        # Target bandwidth in kbps

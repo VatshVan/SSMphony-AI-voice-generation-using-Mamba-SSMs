@@ -1,0 +1,15 @@
+# torch>=2.1.0
+# torchaudio>=2.1.0
+# numpy<2.0.0
+scipy
+matplotlib
+causal-conv1d>=1.4.0
+mamba-ssm>=2.2.0
+triton>=2.1.0
+einops>=0.7.0
+encodec>=0.1.1
+transformers>=4.33.0
+pyyaml
+tqdm
+packaging
+huggingface_hub
