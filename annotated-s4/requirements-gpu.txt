@@ -1,7 +1,7 @@
 --find-links https://storage.googleapis.com/jax-releases/jax_cuda_releases.html
 
 # Core Deep Learning (PyTorch Ecosystem)
-torch>=2.5.1
+torch>=2.8.0
 torchvision>=0.20.1
 torchaudio>=2.5.1
 # torchfsdd removed: Use torch.distributed.fsdp instead
